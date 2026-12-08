@@ -6,6 +6,7 @@ Auto-updating tracking dashboards built by NorthSide. One folder per brand.
 |---|---|---|
 | Sujata | [Amazon Rank Tracker](https://akash-northside.github.io/Dashboards/Sujata/Sujata_Rank_Dashboard.html) | Daily, after each scan |
 | Sujata | [Amazon Performance Dashboard](https://akash-northside.github.io/Dashboards/Sujata/Sujata_Amazon_Performance_Dashboard.html) | Weekly, with the weekly report |
+| Sujata | [Blinkit Sales & Ads Dashboard](https://akash-northside.github.io/Dashboards/Sujata/Sujata_Blinkit_Dashboard.html) | After each Blinkit data drop |
 | Elevens Coffee | [Coffee Pods Market Tracker](https://akash-northside.github.io/Dashboards/ElevensCoffee/Elevens_Coffee_Pods_Market_Share_Dashboard.html) | Monthly, after each market scan |
 | FunPops | [Daily Sales & Marketing Report](https://akash-northside.github.io/Dashboards/FunPops-DSR/FunPops_DSR_Dashboard.html) | Daily, after each DSR run |
 | Oddy Uniwrap | [Daily Sales & Marketing Report](https://akash-northside.github.io/Dashboards/Oddy-Uniwrap-DSR/Oddy_Uniwrap_DSR_Dashboard.html) | Daily, after each DSR run |
